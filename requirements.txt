@@ -1,0 +1,3 @@
+# Direct dependency. pip resolves the rest (httpx, pydantic, ...).
+# Pinned to what the lab was verified against; bump when you want a newer SDK.
+anthropic==0.112.0

@@ -1,0 +1,12 @@
+# Secrets / local config -- keep private values out of the public repo
+.env
+
+# Virtualenv
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
